@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video en las Herramientas Multimedia</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+        * {
+            font-family: 'Press Start 2P', cursive;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ffd400;
+            text-shadow: 2px 2px 4px #000;
+            margin-bottom: 40px;
+        }
+
+        .back-btn {
+            background: #ff89c9;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            color: #241200;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #ff5fb8;
+        }
+
+        footer {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<button class="back-btn" onclick="volverATecnologias()">← Volver a Unidades</button>
+
+<header class="sticky-header">
+    <h1>Video en las Herramientas Multimedia</h1>
+</header>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 160px; margin-top: 40px;">
+
+    <!-- COLUMNA IZQUIERDA: TEXTO -->
+    <div style="width: 70%; text-align: justify; padding-left: 45px;">
+
+        <p style="margin-bottom: 30px;">
+            El video es uno de los elementos más importantes dentro de las herramientas multimedia, ya que integra imagen,
+            sonido y movimiento, facilitando la explicación de procesos, conceptos complejos y situaciones reales.
+        </p>
+
+        <p style="margin-bottom: 30px;">
+            Su uso permite transmitir información de manera dinámica, captar la atención del usuario y generar mayor impacto
+            emocional, lo que favorece la comprensión y la memorización de los contenidos presentados.
+        </p>
+
+        <p>
+            En entornos educativos y profesionales, el video se utiliza para tutoriales, simulaciones, presentaciones y
+            capacitación, aprovechando su capacidad para mostrar información de forma clara y secuencial.
+        </p>
+
+    </div>
+
+    <!-- COLUMNA DERECHA: IMÁGENES -->
+    <div style="width: 45%; display: flex; flex-direction: column; gap: 30px;">
+        <img src="img/vid1.jpeg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+
+        <img src="img/vid2.jpeg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Proyecto Multimedia · Estilo retro ✨
+</footer>
+
+<script>
+function volverATecnologias() {
+    window.location.href = "index.html#tecnologias";
+}
+</script>
+
+</body>
+</html>

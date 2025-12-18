@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Video Simple</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        body {
+            background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+            margin: 0;
+            color: white;
+        }
+
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            background: #4b0a5b;
+            padding: 20px;
+            text-align: center;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #ffd400;
+            margin: 10px 0;
+        }
+
+        .back-btn {
+            background: #ff89c9;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .content {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        video {
+            max-width: 80%;
+            border-radius: 15px;
+            box-shadow: 0 0 20px black;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="sticky-header">
+    <button class="back-btn" onclick="location.href='pag9.html'">
+        ← Volver
+    </button>
+    <h1>Video Simple</h1>
+</header>
+
+<div class="content">
+    <video controls>
+        <source src="videos/Video_simple.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+    </video>
+</div>
+<footer>
+    © 2025 Proyecto Multimedia · Estilo retro ✨
+</footer>
+</body>
+</html>

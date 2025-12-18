@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <button class="back-btn" onclick="volverATecnologias()">← Volver a Unidades</button>
+    <title>Tipos de Herramientas Multimedia</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        * {
+            font-family: 'Press Start 2P', cursive;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #ffd400;
+            text-shadow: 2px 2px 4px #000;
+            margin-bottom: 40px;
+        }
+        .back-btn {
+            background: #ff89c9;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            color: #241200;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+        .back-btn:hover {
+            background: #ff5fb8;
+        }
+        footer {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="sticky-header">
+    <h1>Tipos de Herramientas Multimedia</h1>
+</header>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; margin-top: 40px;">
+
+    <!-- TEXTO ARRIBA IZQUIERDA -->
+    <div style="width: 48%; text-align: left;">
+        <p>
+            El contenido multimedia está compuesto por distintos formatos digitales, cada uno diseñado para comunicar
+            información de manera específica y efectiva según el contexto.
+        </p>
+
+        <p><strong>Texto:</strong> Es el formato base que permite transmitir información directa y construir estructuras 
+        narrativas. Además, es esencial para el SEO y la accesibilidad en plataformas digitales.</p>
+
+        <p><strong>Imagen:</strong> Incluye fotografías, ilustraciones y gráficos. Su función es captar la atención y 
+        comunicar ideas rápidamente, mejorando la estética y el entendimiento visual.</p>
+    </div>
+
+    <!-- IMAGEN ARRIBA DERECHA -->
+    <div style="width: 38%;">
+        <img src="img/thm1.jpg" alt="Imagen relacionada" style="width: 100%; border-radius: 12px; border: 2px solid #ff89c9;">
+    </div>
+
+    <!-- IMAGEN ABAJO IZQUIERDA -->
+    <div style="width: 38%; margin-top: 40px;">
+        <img src="img/thm2.jpg" alt="Imagen relacionada" style="width: 100%; border-radius: 12px; border: 2px solid #ff89c9;">
+    </div>
+
+    <!-- TEXTO ABAJO DERECHA -->
+    <div style="width: 48%; text-align: left; margin-top: 40px;">
+        <p><strong>Audio:</strong> Incluye música, podcasts y efectos de sonido. Es ideal para generar atmósfera y emoción, 
+        y permite comunicar sin necesidad de depender de la vista.</p>
+
+        <p><strong>Video:</strong> Combina imagen en movimiento con audio. Es el formato más inmersivo, utilizado para 
+        tutoriales, demostraciones y narrativas dinámicas.</p>
+
+        <p><strong>GIF:</strong> Es una secuencia corta de imágenes en bucle. Se usa para expresar emociones, mostrar 
+        animaciones breves o ilustrar acciones de manera rápida y ligera.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Proyecto Multimedia · Estilo retro ✨
+</footer>
+<script>
+function volverATecnologias() {
+    window.location.href = "index.html#tecnologias";
+}
+</script>
+</body>
+</html>

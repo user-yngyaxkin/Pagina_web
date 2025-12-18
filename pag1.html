@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+        <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <button class="back-btn" onclick="volverATecnologias()">← Volver a Unidades</button>
+            <title>Antecedentes De La Realidad Virtual</title>
+            <link rel="stylesheet" href="estilos.css">
+            <style>
+                @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+                * {
+                    font-family: 'Press Start 2P', cursive;
+                    box-sizing: border-box;
+                }
+                
+                body {
+                    background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+                    color: #fff;
+                    text-align: center;
+                    padding: 20px;
+                    
+                }
+                h1 {
+                    color: #ffd400;
+                    text-shadow: 2px 2px 4px #000;
+                    margin-bottom: 40px;
+                }
+                .tema-card {
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 20px;
+                    border-radius: 12px;
+                    margin: 20px auto;
+                    width: 80%;
+                    max-width: 600px;
+                    cursor: pointer;
+                    transition: transform 0.3s, background-color 0.3s;
+                    border: 2px solid #ff89c9;
+                }
+                .tema-card:hover {
+                    background: rgba(255, 255, 255, 0.2);
+                    transform: scale(1.05);
+                }
+                .tema-card h3 {
+                    margin: 0;
+                    color: #ff89c9;
+                }
+                .back-btn {
+                    background: #ff89c9;
+                    border: none;
+                    padding: 10px 20px;
+                    border-radius: 10px;
+                    color: #241200;
+                    font-weight: bold;
+                    cursor: pointer;
+                    margin-bottom: 20px;
+                    transition: 0.3s;
+                }
+                .back-btn:hover {
+                    background: #ff5fb8;
+                }
+                footer {
+                    margin-top: 40px; /* Cambia 40px por el espacio que quieras */
+                }
+            </style>
+        </head>
+        <body>
+    <header class="sticky-header">
+        <h1>Antecedentes De La Realidad Virtual</h1>
+    </header>
+    
+    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 160px; margin-top: 40px;">
+
+    <!-- COLUMNA IZQUIERDA: TEXTO -->
+    <div style="width: 70%; text-align: justify; padding-left: 45px;">
+
+        <p>
+            La Realidad Virtual (RV) no es un invento reciente. Sus orígenes se remontan a mediados del siglo XX
+            con conceptos como el Sensorama de Morton Heilig (1957), una máquina que ofrecía experiencias
+            multisensoriales (vista, oído, tacto, olfato).
+        </p>
+        <br><br>
+        <p>
+            Sin embargo, el término "Realidad Virtual" fue popularizado por Jaron Lanier en la década de 1980.
+            Los avances en gráficos 3D y en la potencia de cómputo en las últimas décadas han sido cruciales para
+            llevar la RV de la ciencia ficción a aplicaciones prácticas en campos como el entretenimiento, la
+            medicina y la educación.
+        </p>
+        <br><br>
+        <p>
+            La evolución de la RV ha permitido su expansión a diversos sectores, transformando la manera en
+            que interactuamos con la información y con entornos digitales cada vez más inmersivos y realistas.
+        </p>
+    </div>
+
+    <!-- COLUMNA DERECHA: IMÁGENES -->
+    <div style="width: 45%; display: flex; flex-direction: column; gap: 30px;">
+        <img src="img/rv1.jpg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+
+        <img src="img/rv2.jpg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+    </div>
+
+</div>
+
+
+    </div>
+    <div></div>
+    <script>
+function volverATecnologias() {
+    window.location.href = "index.html#tecnologias";
+}
+</script>
+</body>
+
+<footer>
+    © 2025 Proyecto Multimedia · Estilo retro ✨
+</footer>
+
+</html>

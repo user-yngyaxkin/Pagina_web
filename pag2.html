@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <button class="back-btn" onclick="volverATecnologias()">← Volver a Unidades</button>
+    <title>Entornos Virtuales</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        * {
+            font-family: 'Press Start 2P', cursive;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #ffd400;
+            text-shadow: 2px 2px 4px #000;
+            margin-bottom: 40px;
+        }
+        .back-btn {
+            background: #ff89c9;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            color: #241200;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+        .back-btn:hover {
+            background: #ff5fb8;
+        }
+        footer {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+<header class="sticky-header">
+    <h1>Entornos Virtuales</h1>
+</header>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 160px; margin-top: 40px;">
+
+    <!-- COLUMNA IZQUIERDA: TEXTO -->
+    <div style="width: 70%; text-align: justify; padding-left: 45px;">
+
+        <p style="margin-bottom: 30px;">
+            Un entorno virtual es un espacio simulado por computadora con el que el usuario puede interactuar de manera inmersiva. 
+            Estos entornos pueden ser réplicas detalladas del mundo real o creaciones totalmente fantásticas.
+        </p>
+
+        <p style="margin-bottom: 30px;">
+            Su característica principal es la capacidad de generar una sensación de presencia en el usuario. 
+            Los entornos virtuales se utilizan para diferentes fines en diversas áreas.
+        </p>
+
+        <p style="margin-bottom: 30px;">
+            <strong>Capacitación:</strong> Simular situaciones peligrosas o costosas, como entrenamiento de pilotos o cirujanos.
+        </p>
+
+        <p style="margin-bottom: 30px;">
+            <strong>Diseño y Arquitectura:</strong> Visualizar y modificar prototipos o edificios antes de su construcción.
+        </p>
+
+        <p>
+            <strong>Entretenimiento:</strong> Videojuegos y experiencias interactivas que permiten al usuario explorar mundos virtuales.
+        </p>
+
+    </div>
+
+    <!-- COLUMNA DERECHA: IMÁGENES -->
+    <div style="width: 45%; display: flex; flex-direction: column; gap: 30px;">
+        <img src="img/ev.jpg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+
+        <img src="img/ev2.jpeg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+    </div>
+
+</div>
+
+<script>
+function volverATecnologias() {
+    window.location.href = "index.html#tecnologias";
+}
+</script>
+
+</body>
+
+<footer>
+    © 2025 Proyecto Multimedia · Estilo retro ✨
+</footer>
+</html>

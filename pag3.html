@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo De Herramientas Digitales</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+        * {
+            font-family: 'Press Start 2P', cursive;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ffd400;
+            text-shadow: 2px 2px 4px #000;
+            margin-bottom: 40px;
+        }
+
+        .back-btn {
+            background: #ff89c9;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            color: #241200;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #ff5fb8;
+        }
+
+        footer {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<button class="back-btn" onclick="volverATecnologias()">← Volver a Unidades</button>
+
+<header class="sticky-header">
+    <h1>Desarrollo De Herramientas Digitales</h1>
+</header>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 160px; margin-top: 40px;">
+
+    <!-- COLUMNA IZQUIERDA: TEXTO -->
+    <div style="width: 70%; text-align: justify; padding-left: 45px;">
+
+        <p style="margin-bottom: 30px;">
+            Las herramientas multimedia (software para crear, editar y manipular audio, video, gráficos y texto) 
+            han evolucionado significativamente. Inicialmente, eran costosas y complejas.
+        </p>
+
+        <p style="margin-bottom: 30px;">
+            Hoy en día, la tendencia es hacia plataformas más accesibles, intuitivas y colaborativas, 
+            muchas de ellas basadas en la nube. La clave está en la capacidad de manejar contenido 
+            de alta resolución como 4K y 8K, manteniendo un flujo de trabajo estable y eficiente.
+        </p>
+
+        <p style="margin-bottom: 30px;">
+            Además, la integración de Inteligencia Artificial (IA) ha transformado el desarrollo de herramientas digitales: 
+            edición automatizada, transcripción de voz, mejora de imágenes y procesos inteligentes que ahorran tiempo 
+            al creador.
+        </p>
+
+        <p>
+            Gracias a esta evolución, la creación de contenido de calidad profesional ha sido democratizada, 
+            permitiendo que más personas accedan a tecnologías antes exclusivas de estudios especializados.
+        </p>
+
+    </div>
+
+    <!-- COLUMNA DERECHA: IMÁGENES -->
+    <div style="width: 45%; display: flex; flex-direction: column; gap: 30px;">
+        <img src="img/hm1.jpg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+
+        <img src="img/hm2.jpg" alt="Imagen relacionada"
+             style="width: 85%; border-radius: 12px; border: 2px solid #ff89c9;">
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Proyecto Multimedia · Estilo retro ✨
+</footer>
+
+<script>
+function volverATecnologias() {
+    window.location.href = "index.html#tecnologias";
+}
+</script>
+
+</body>
+</html>

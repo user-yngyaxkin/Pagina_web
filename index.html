@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Herramientas Multimedia</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <audio id="background-audio" loop>
+        <source src="himno-ipn.mp3.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <div class="background-effect">
+        <div class="clouds"></div>
+        <div class="clouds-layer-2"></div>
+    </div>
+
+    <section id="splash-screen" class="active">
+        <h1>HERRAMIENTAS MULTIMEDIA</h1>
+        <button id="enter-btn">ENTRAR ✨</button>
+    </section>
+
+    <div id="main-content" style="display: none;">
+        <header>
+            <div class="header-content">
+                <h1>HERRAMIENTAS MULTIMEDIA</h1>
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <button id="btn-volume-down" class="control-btn">🔉-</button>
+                    <button id="btn-volume-up" class="control-btn">🔊+</button>
+                    <button id="btn-audio-toggle" class="control-btn">🔊 Tocar</button>
+                    <button id="btn-logout">SALIR 🚪</button>
+                </div>
+            </div>
+            <nav>
+                <button id="btn-welcome">Inicio</button>
+                <button id="btn-members">Integrantes</button>
+                <button id="btn-units">Unidades</button>
+                <button id="btn-hymn">Himno</button> 
+            </nav>
+        </header>
+
+        <main>
+            <section id="welcome-section" class="active">
+                <h2>¿Qué son las Herramientas Multimedia?</h2>
+                <p>
+                    Las herramientas multimedia son aplicaciones y software que permiten crear, editar y manipular
+                    diferentes tipos de contenido como texto, imágenes, audio, video y animaciones. Estas herramientas
+                    son fundamentales en el desarrollo de proyectos digitales interactivos y experiencias de usuario enriquecidas.
+                </p>
+                <p>
+                    En el ámbito educativo, las herramientas multimedia facilitan la creación de materiales didácticos
+                    atractivos que pueden mejorar significativamente el proceso de aprendizaje.
+                </p>
+                <div style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 12px; max-width: 600px; margin: 20px auto; color: #ffbfe0;">
+                    <h3 style="color: #ffd400; margin-top: 0;">Nuestro Equipo</h3>
+                    <p>
+                        Somos un equipo de 5 estudiantes dedicados al desarrollo de proyectos multimedia.
+                        Puedes conocer más sobre cada integrante en la sección correspondiente.
+                    </p>
+                </div>
+            </section>
+
+            <section id="members-section">
+                <h2>Integrantes del Equipo</h2>
+                <div class="members" id="members-list"></div>
+            </section>
+
+            <section id="task-section">
+                <button id="back-to-members" class="back-btn">← Volver a integrantes</button>
+                <h2 id="member-name"></h2>
+                <h3>Subir archivo de tarea</h3>
+                <div class="task-input-group">
+                    <input type="file" id="task-file" />
+                    <select id="task-unit-select">
+                        <option value="Unidad 1">Unidad 1</option>
+                        <option value="Unidad 2">Unidad 2</option>
+                        <option value="Unidad 3">Unidad 3</option>
+                    </select>
+                    <button class="add-task" id="add-task-btn">Subir</button>
+                </div>
+                <h3>Archivos subidos</h3>
+                <ul id="task-list"></ul>
+            </section>
+
+            <section id="units-section">
+                <button id="back-to-welcome" class="back-btn">← Volver al inicio</button>
+                <h2>Unidades de Trabajo</h2>
+                <div class="units">
+                    <div class="unit">
+                        <h2>Contexto de Multimedia</h2>
+                        <button class="start-btn" onclick="showUnitTasks('Unidad 1')">VER MÁS</button>
+                    </div>
+                    <div class="unit">
+                        <h2>Tecnologías Emergentes</h2>
+                        <button class="start-btn" onclick="showUnitTasks2('Unidad 2')">VER MÁS</button>
+                    </div>
+                    <div class="unit">
+                        <h2>Desarrollo e Integración</h2>
+                        <button class="start-btn" onclick="showUnitTasks3('Unidad 3')">VER MÁS</button>
+                    </div>
+                </div>
+                <div>
+                    <br>
+                    <br>
+                </div>
+                <div class="units">
+                    <div class="unit">
+                        <h2>Tareas U1</h2>
+                        <button class="start-btn" onclick="showUnitTasks4('Unidad 1')">VER TAREAS</button>
+                    </div>
+                    <div class="unit">
+                        <h2>Tareas U2</h2>
+                        <button class="start-btn" onclick="showUnitTasks4('Unidad 2')">VER TAREAS</button>
+                    </div>
+                    <div class="unit">
+                        <h2>Tareas U3</h2>
+                        <button class="start-btn" onclick="showUnitTasks4('Unidad 3')">VER TAREAS</button>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="hymn-section">
+                <h2>Himno a Nuestra Institución</h2>
+                <div class="hymn-text">
+                    <div class="hymn-column left-column">
+                        <p>
+                            Politécnico, fragua encendida
+                            con la chispa del genio creador
+                            en ti forja su nueva estructura
+                            nuestra noble y pujante nación.
+                            En la aurora de un día venturoso
+                            te dio vida la Revolución;
+                            una estrella te puso en las manos,
+                            ¡que no apague su limpio fulgor!
+                        </p>
+                        <p>
+                            <strong>(CORO)</strong>
+                            Su libertad
+                            México crea,
+                            surge la Patria
+                            nace la luz;
+                            nos convoca tu voz, Politécnico,
+                            nos conduce tu amor, juventud.
+                        </p>
+                        <p>
+                            En dinámico anhelo conjugas
+                            las dos fuerzas de un mundo viril:
+                            es la ciencia crisol de esperanzas
+                            es la técnica impulso motriz.
+                            Guinda y blanco, indómita almena
+                            que defiende tu ardor juvenil,
+                            oriflama en las lides gallardas
+                            en tus manos triunfal banderín.
+                        </p>
+                    </div>
+                    <div class="hymn-column right-column">
+                        <p>
+                            <strong>(CORO)</strong>
+                            Tus brigadas de nítida albura
+                            ciencia augusta, saber bondad,
+                            en su diaria tarea resplandecen
+                            infinita su dadiva ideal.
+                            Energía que modelas paisajes
+                            insurgente y activo soñar,
+                            un humano concepto sostiene
+                            tu cultura de ser integral.
+                        </p>
+                        <p>
+                            <strong>(CORO)</strong>
+                            Mueve al hombre tu fe constructiva
+                            se oye el ritmo de su despertar,
+                            sinfonía de las urbes fabriles
+                            alma agreste de un himno rural.
+                            Corazón valeroso y ardiente
+                            que edificas baluarte de paz
+                            solidaria su acción con tus filas
+                            vive el pueblo tu hermosa verdad.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            </main>
+
+        <footer>
+            © 2025 Proyecto Multimedia · Estilo retro ✨
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+    <script>
+        const members = [
+            { name: "Jonathan Daniel Quintana Arana", img: "img/Jonathan.jpeg" },
+            { name: "Arista Durán Yaxkin Raúl", img: "img/Yax.jpeg" },
+            { name: "Marco Antonio Santiago Hernández", img: "img/Lentes.jpeg" },
+            { name: "Edgar Aguilar Arenas", img: "img/Ondulado.jpeg" },
+            { name: "Christopher Dayan Pérez Rueda", img: "img/Chinos.jpeg" }
+        ];
+
+        const tasks = {};
+
+        const splashScreen = document.getElementById('splash-screen');
+        const mainContent = document.getElementById('main-content');
+        const enterBtn = document.getElementById('enter-btn');
+        const btnLogout = document.getElementById('btn-logout'); 
+        const btnAudioToggle = document.getElementById('btn-audio-toggle'); 
+        const btnVolumeUp = document.getElementById('btn-volume-up'); 
+        const btnVolumeDown = document.getElementById('btn-volume-down'); 
+        // Eliminado: const btnAudioMute = document.getElementById('btn-audio-mute'); 
+
+        const btnWelcome = document.getElementById('btn-welcome');
+        const btnMembers = document.getElementById('btn-members');
+        const btnUnits = document.getElementById('btn-units');
+        const btnHymn = document.getElementById('btn-hymn');
+        const welcomeSection = document.getElementById('welcome-section');
+        const membersSection = document.getElementById('members-section');
+        const taskSection = document.getElementById('task-section');
+        const unitsSection = document.getElementById('units-section');
+        const hymnSection = document.getElementById('hymn-section'); 
+        const membersList = document.getElementById('members-list');
+        const backToMembersBtn = document.getElementById('back-to-members');
+        const backToWelcomeBtn = document.getElementById('back-to-welcome');
+        const memberNameEl = document.getElementById('member-name');
+        const taskFileInput = document.getElementById('task-file');
+        const taskUnitSelect = document.getElementById('task-unit-select');
+        const addTaskBtn = document.getElementById('add-task-btn');
+        const taskList = document.getElementById('task-list');
+        
+        // Referencia al elemento de audio
+        const backgroundAudio = document.getElementById('background-audio');
+        // Define el paso del volumen (0.1 = 10% del volumen total)
+        const VOLUME_STEP = 0.1; 
+
+        let currentMember = null;
+        
+        // Función auxiliar para actualizar el texto del botón Play/Pause
+        function updateAudioButtonText() {
+            if (backgroundAudio.paused) {
+                btnAudioToggle.textContent = '🔊 Tocar';
+            } else {
+                btnAudioToggle.textContent = '🔇 Pausar';
+            }
+        }
+
+        function showSection(section) {
+            const allSections = [welcomeSection, membersSection, taskSection, unitsSection, hymnSection]; 
+            allSections.forEach(sec => sec.style.display = 'none');
+            section.style.display = 'block';
+
+            const allNavButtons = [btnWelcome, btnMembers, btnUnits, btnHymn]; 
+            allNavButtons.forEach(btn => btn.classList.remove('active'));
+
+            if (section === welcomeSection) btnWelcome.classList.add('active');
+            else if (section === membersSection) btnMembers.classList.add('active');
+            else if (section === unitsSection) btnUnits.classList.add('active');
+            else if (section === hymnSection) btnHymn.classList.add('active'); 
+        }
+        
+        // Función para ir a la portada (splash screen)
+        function goToSplashScreen() {
+            mainContent.style.display = 'none';
+            splashScreen.style.display = 'flex';
+            // Pausar el audio al salir
+            if (backgroundAudio) {
+                backgroundAudio.pause();
+                // Opcional: reiniciar el audio para que empiece desde el inicio
+                backgroundAudio.currentTime = 0; 
+                updateAudioButtonText(); // Restablecer el texto al salir
+            }
+        }
+
+        function renderMembers() {
+            membersList.innerHTML = '';
+            members.forEach((member, index) => {
+                const div = document.createElement('div');
+                div.className = 'member';
+                div.innerHTML = `
+                    <img src="${member.img}" alt="Foto de ${member.name}" />
+                    <p>${member.name}</p>
+                `;
+                div.addEventListener('click', () => openMemberTasks(index));
+                membersList.appendChild(div);
+                if (!tasks[member.name]) {
+                    tasks[member.name] = {
+                        'Unidad 1': [],
+                        'Unidad 2': [],
+                        'Unidad 3': []
+                    };
+                }
+            });
+        }
+
+        function openMemberTasks(index) {
+            currentMember = members[index];
+            memberNameEl.textContent = currentMember.name;
+            taskFileInput.value = '';
+            renderTasksList();
+            showSection(taskSection);
+        }
+
+        function renderTasksList() {
+            taskList.innerHTML = '';
+            for (const unit in tasks[currentMember.name]) {
+                const unitTasks = tasks[currentMember.name][unit];
+                if (unitTasks.length > 0) {
+                    const h4 = document.createElement('h4');
+                    h4.textContent = unit;
+                    h4.style.color = '#ff89c9';
+                    taskList.appendChild(h4);
+
+                    unitTasks.forEach((file, index) => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `
+                            <span>${file.name}</span>
+                            <button onclick="removeTask('${unit}', ${index})" style="background:#ff5f5f; border:none; color:#241200; font-weight:bold; border-radius:6px; padding:2px 6px; cursor:pointer;">Eliminar</button>
+                        `;
+                        taskList.appendChild(li);
+                    });
+                }
+            }
+            if (taskList.children.length === 0 || (taskList.children.length === 1 && taskList.firstElementChild.tagName !== 'H4')) {
+                const li = document.createElement('li');
+                li.textContent = 'No hay archivos subidos aún.';
+                li.style.fontStyle = 'italic';
+                li.style.color = '#ccc';
+                taskList.appendChild(li);
+            }
+        }
+
+        // FUNCIÓN PARA LEER EL CONTENIDO DE PDFS Y ARCHIVOS DE TEXTO
+        function addTask() {
+            const files = taskFileInput.files;
+            if (!files || files.length === 0) {
+                alert('Por favor, selecciona un archivo para subir.');
+                return;
+            }
+            const file = files[0];
+            const selectedUnit = taskUnitSelect.value;
+            const unitTasks = tasks[currentMember.name][selectedUnit];
+
+            if (unitTasks.some(existingFile => existingFile.name === file.name)) {
+                alert('Este archivo ya ha sido subido a esta unidad. Por favor, sube un archivo con un nombre diferente.');
+                return;
+            }
+
+            // 1. Guardar la URL temporal para el enlace 'Ver Archivo'
+            const fileURL = URL.createObjectURL(file);
+            
+            // 2. Usar FileReader para obtener el contenido del archivo
+            const reader = new FileReader();
+            
+            reader.onload = async function(event) {
+                let fileContent = 'Contenido no legible o binario.';
+                
+                if (file.type === 'application/pdf') {
+                    // Cargar PDF y extraer texto
+                    try {
+                        // Establecer la ruta de trabajo de pdf.js
+                        if (typeof pdfjsLib === 'undefined') {
+                            throw new Error("La librería pdf.js no está cargada correctamente.");
+                        }
+                        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';
+                        
+                        const pdfData = event.target.result;
+                        const loadingTask = pdfjsLib.getDocument({ data: pdfData });
+                        const pdf = await loadingTask.promise;
+                        
+                        let fullText = '';
+                        for (let i = 1; i <= pdf.numPages; i++) {
+                            const page = await pdf.getPage(i);
+                            const textContent = await page.getTextContent();
+                            // Juntar elementos de texto, añadiendo un espacio si no es el final
+                            fullText += textContent.items.map(s => s.str).join(' ') + '\n\n';
+                        }
+                        fileContent = fullText.trim() || 'El PDF no contenía texto legible.';
+                    } catch (error) {
+                        console.error("Error al leer PDF:", error);
+                        fileContent = `Error al procesar el PDF: ${error.message}.`;
+                    }
+                } else if (file.type.startsWith('text/') || file.type === 'application/json' || file.name.endsWith('.html')) {
+                    // Leer archivos de texto y código directamente
+                    fileContent = event.target.result;
+                }
+                
+                // 3. Guardar la información en la estructura de tareas
+                unitTasks.push({ 
+                    name: file.name, 
+                    url: fileURL, 
+                    content: fileContent, // ¡Aquí guardamos el contenido extraído!
+                    type: file.type 
+                });
+                
+                taskFileInput.value = '';
+                renderTasksList();
+                alert(`Archivo subido y contenido leído correctamente a la ${selectedUnit} ✨`);
+            };
+
+            // Leer el archivo como ArrayBuffer para PDFs, o como texto para otros tipos (opcional)
+            if (file.type === 'application/pdf') {
+                reader.readAsArrayBuffer(file);
+            } else {
+                reader.readAsText(file); // Funciona para .txt, .html, etc.
+            }
+        }
+
+
+        function removeTask(unit, index) {
+            tasks[currentMember.name][unit].splice(index, 1);
+            renderTasksList();
+        }
+
+        function showUnitTasks(unitName) {
+            const unitNamesMap = {
+                'Unidad 1': 'Contexto de Multimedia'
+            };
+            const displayUnitName = unitNamesMap[unitName];
+            
+            const blogWindow = window.open('', '_blank');
+            const blogHTML = generateBlogPage(unitName, displayUnitName);
+            blogWindow.document.write(blogHTML);
+            blogWindow.document.close();
+        }
+
+        function showUnitTasks2(unitName) {
+            const unitNamesMap = {
+                'Unidad 2': 'Tecnologías Emergentes'
+            };
+            const displayUnitName = unitNamesMap[unitName];
+            
+            const blogWindow = window.open('', '_blank');
+            const blogHTML = generateBlogPage2(unitName, displayUnitName);
+            blogWindow.document.write(blogHTML);
+            blogWindow.document.close();
+        }
+
+        function showUnitTasks3(unitName) {
+            const unitNamesMap = {
+                'Unidad 3': 'Desarrollo e Integración'
+            };
+            const displayUnitName = unitNamesMap[unitName];
+            
+            const blogWindow = window.open('', '_blank');
+            const blogHTML = generateBlogPage3(unitName, displayUnitName);
+            blogWindow.document.write(blogHTML);
+            blogWindow.document.close();
+        }
+
+        function showUnitTasks4(unitName) {
+            const unitNamesMap = {
+                'Unidad 1': 'Contexto de Multimedia',
+                'Unidad 2': 'Tecnologías Emergentes',
+                'Unidad 3': 'Desarrollo e Integración'
+            };
+            const displayUnitName = unitNamesMap[unitName];
+            
+            const blogWindow = window.open('', '_blank');
+            const blogHTML = generateBlogPage4(unitName, displayUnitName);
+            blogWindow.document.write(blogHTML);
+            blogWindow.document.close();
+        }
+
+        // FUNCIÓN PARA MOSTRAR EL CONTENIDO EXTRAÍDO
+        function generateBlogPage4(unitName, displayUnitName) {
+            let memberPosts = '';
+            members.forEach(member => {
+                const memberTasks = tasks[member.name][unitName];
+                let taskListHTML = '';
+                if (memberTasks && memberTasks.length > 0) {
+                    taskListHTML = memberTasks.map((file, index) => { 
+                        let fileContentType = '';
+                        // Si hay contenido extraído, lo mostramos
+                        if (file.content) {
+                            // Usamos <pre> para mantener el formato y mostramos un fragmento
+                            fileContentType = `
+                                <div class="file-content">
+                                    <h4 style="font-size: 0.8rem; margin: 0; padding-bottom: 5px; color: #ff89c9;">Contenido (Vista previa):</h4>
+                                    <pre>${file.content.substring(0, 800)}...</pre>
+                                </div>
+                            `;
+                        }
+
+                        return `
+                            <li>
+                                <div class="task-info">
+                                    <p>${file.name}</p>
+                                    <a href="${file.url}" target="_blank">Ver Archivo</a>
+                                </div>
+                                ${fileContentType}
+                            </li>
+                        `;
+                    }).join('');
+                } else {
+                    taskListHTML = `<li><p style="font-style: italic; color: #ccc;">No hay tareas asignadas a esta unidad.</p></li>`;
+                }
+
+                memberPosts += `
+                    <div class="blog-post">
+                        <h3>${member.name}</h3>
+                        <div class="post-content">
+                            <ul>
+                                ${taskListHTML}
+                            </ul>
+                        </div>
+                    </div>
+                `;
+            });
+
+            return `
+                <!DOCTYPE html>
+                <html lang="es">
+                <head>
+                    <meta charset="UTF-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>Blog - ${displayUnitName}</title>
+                    <link rel="stylesheet" href="estilos.css">
+                    <style>
+                        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+                        * {
+                            box-sizing: border-box;
+                            font-family: 'Press Start 2P', cursive;
+                        }
+                        body {
+                            background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+                            color: #fff;
+                            margin: 0;
+                            padding: 20px;
+                        }
+                        .blog-container {
+                            max-width: 800px;
+                            margin: 0 auto;
+                        }
+                        h1 {
+                            text-align: center;
+                            color: #ffd400;
+                            text-shadow: 2px 2px 5px #000;
+                            font-size: 2.5rem;
+                            margin-bottom: 40px;
+                        }
+                        .blog-post {
+                            background: rgba(255, 255, 255, 0.1);
+                            padding: 20px;
+                            border-radius: 12px;
+                            margin-bottom: 25px;
+                            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+                            transition: transform 0.3s;
+                        }
+                        .blog-post:hover {
+                            transform: translateY(-5px);
+                        }
+                        .blog-post h3 {
+                            color: #ff89c9;
+                            margin-top: 0;
+                            font-size: 1.5rem;
+                            border-bottom: 2px solid #ff89c9;
+                            padding-bottom: 10px;
+                        }
+                        .post-content ul {
+                            list-style: none;
+                            padding: 0;
+                        }
+                        .post-content li {
+                            background: rgba(255, 255, 255, 0.08);
+                            padding: 10px;
+                            border-radius: 8px;
+                            margin-bottom: 10px;
+                            word-break: break-all;
+                        }
+                        .post-content .task-info {
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            flex-wrap: wrap;
+                            margin-bottom: 10px;
+                        }
+                        .post-content .task-info p {
+                            margin: 0;
+                            font-size: 0.9rem;
+                            word-wrap: break-word;
+                            white-space: pre-wrap;
+                        }
+                        .post-content .task-info a {
+                            background: #ffd400;
+                            color: #241200;
+                            padding: 8px 12px;
+                            border-radius: 6px;
+                            text-decoration: none;
+                            font-weight: bold;
+                            transition: background-color 0.3s;
+                            white-space: nowrap;
+                            font-size: 0.8rem;
+                        }
+                        .post-content .task-info a:hover {
+                            background-color: #ffb800;
+                        }
+                        .back-btn {
+                            background: #ff89c9;
+                            border: none;
+                            padding: 8px 15px;
+                            border-radius: 8px;
+                            color: #241200;
+                            font-weight: bold;
+                            cursor: pointer;
+                            margin-bottom: 15px;
+                            transition: background-color 0.3s;
+                        }
+                        .back-btn:hover {
+                            background-color: #ff5fb8;
+                        }
+                        
+                        /* Estilos para el contenido del archivo en el blog */
+                        .file-content {
+                            margin-top: 15px;
+                            background: #fff;
+                            color: #000;
+                            padding: 10px;
+                            border-radius: 8px;
+                            max-height: 250px;
+                            overflow-y: auto;
+                        }
+
+                        .file-content pre {
+                            white-space: pre-wrap; 
+                            word-wrap: break-word; 
+                            font-size: 0.7rem;
+                            font-family: monospace; 
+                            color: #000;
+                            margin: 0;
+                            padding: 10px;
+                            border: 1px solid #ccc;
+                            border-radius: 6px;
+                            background-color: #f7f7f7;
+                            max-height: 200px;
+                            overflow-y: auto;
+                        }
+                        
+                    </style>
+                </head>
+                <body>
+                    <div class="blog-container">
+                        <button onclick="window.close()" class="back-btn">← Volver a Unidades</button>
+                        <header class="sticky-header">
+                            <h1>Tareas de ${displayUnitName}</h1>
+                        </header>
+                        ${memberPosts}
+                    </div>
+                </body>
+                </html>
+            `;
+        }
+
+        // FUNCIÓN PARA MOSTRAR EL CONTENIDO EXTRAÍDO
+function generateBlogPage(unitName, displayUnitName) {
+    // Lista de temas
+    const temas = [
+        { titulo: "Tema 1: Herramientas Multimedia", pagina: "pag5.html" },
+        { titulo: "Tema 2: Tipos De Herramientas Multimedia", pagina: "pag6.html" }
+    ];
+
+    let temasHTML = temas.map(t => `
+        <div class="tema-card" onclick="window.open('${t.pagina}', '_blank')">
+            <h3>${t.titulo}</h3>
+        </div>
+    `).join('');
+
+    return `
+        <!DOCTYPE html>
+        <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Temas - ${displayUnitName}</title>
+            <style>
+                @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+                * {
+                    font-family: 'Press Start 2P', cursive;
+                    box-sizing: border-box;
+                }
+                body {
+                    background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+                    color: #fff;
+                    text-align: center;
+                    padding: 20px;
+                }
+                h1 {
+                    color: #ffd400;
+                    text-shadow: 2px 2px 4px #000;
+                    margin-bottom: 40px;
+                }
+                .tema-card {
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 20px;
+                    border-radius: 12px;
+                    margin: 20px auto;
+                    width: 80%;
+                    max-width: 600px;
+                    cursor: pointer;
+                    transition: transform 0.3s, background-color 0.3s;
+                    border: 2px solid #ff89c9;
+                }
+                .tema-card:hover {
+                    background: rgba(255, 255, 255, 0.2);
+                    transform: scale(1.05);
+                }
+                .tema-card h3 {
+                    margin: 0;
+                    color: #ff89c9;
+                }
+                .back-btn {
+                    background: #ff89c9;
+                    border: none;
+                    padding: 10px 20px;
+                    border-radius: 10px;
+                    color: #241200;
+                    font-weight: bold;
+                    cursor: pointer;
+                    margin-bottom: 20px;
+                    transition: 0.3s;
+                }
+                .back-btn:hover {
+                    background: #ff5fb8;
+                }
+            </style>
+        </head>
+        <body>
+            <button onclick="window.close()" class="back-btn">← Volver</button>
+            <h1>Temas de ${displayUnitName}</h1>
+            ${temasHTML}
+        </body>
+        <footer>
+            © 2025 Proyecto Multimedia · Estilo retro ✨
+        </footer>
+        </html>
+    `;
+}
+
+function generateBlogPage2(unitName, displayUnitName) {
+    // Lista de temas
+    const temas = [
+        { titulo: "Tema 1: Antecedentes De La Realidad Virtual", pagina: "pag1.html" },
+        { titulo: "Tema 2: Entornos Virtuales", pagina: "pag2.html" },
+        { titulo: "Tema 3: Desarrollo En Las Herramientas Multimedia", pagina: "pag3.html" },
+        { titulo: "Tema 4: Creación De Las Herramientas Multimedia Con El Uso De Tecnologías Emergentes", pagina: "pag4.html" }
+    ];
+
+    let temasHTML = temas.map(t => `
+        <div class="tema-card" onclick="window.open('${t.pagina}', '_blank')">
+            <h3>${t.titulo}</h3>
+        </div>
+    `).join('');
+
+    return `
+        <!DOCTYPE html>
+        <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Temas - ${displayUnitName}</title>
+            <style>
+                @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+                * {
+                    font-family: 'Press Start 2P', cursive;
+                    box-sizing: border-box;
+                }
+                body {
+                    background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+                    color: #fff;
+                    text-align: center;
+                    padding: 20px;
+                }
+                h1 {
+                    color: #ffd400;
+                    text-shadow: 2px 2px 4px #000;
+                    margin-bottom: 40px;
+                }
+                .tema-card {
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 20px;
+                    border-radius: 12px;
+                    margin: 20px auto;
+                    width: 80%;
+                    max-width: 600px;
+                    cursor: pointer;
+                    transition: transform 0.3s, background-color 0.3s;
+                    border: 2px solid #ff89c9;
+                }
+                .tema-card:hover {
+                    background: rgba(255, 255, 255, 0.2);
+                    transform: scale(1.05);
+                }
+                .tema-card h3 {
+                    margin: 0;
+                    color: #ff89c9;
+                }
+                .back-btn {
+                    background: #ff89c9;
+                    border: none;
+                    padding: 10px 20px;
+                    border-radius: 10px;
+                    color: #241200;
+                    font-weight: bold;
+                    cursor: pointer;
+                    margin-bottom: 20px;
+                    transition: 0.3s;
+                }
+                .back-btn:hover {
+                    background: #ff5fb8;
+                }
+            </style>
+        </head>
+        <body>
+            <button onclick="window.close()" class="back-btn">← Volver</button>
+            <h1>Temas de ${displayUnitName}</h1>
+            ${temasHTML}
+        </body>
+        <footer>
+            © 2025 Proyecto Multimedia · Estilo retro ✨
+        </footer>
+        </html>
+    `;
+}
+
+function generateBlogPage3(unitName, displayUnitName) {
+    // Lista de temas
+    const temas = [
+        { titulo: "Tema 1: Video en las Herramientas Multimedia", pagina: "pag7.html" },
+        { titulo: "Tema 2: La Autoría en los Elementos Multimedia", pagina: "pag8.html" },
+        { titulo: "Tema 3: AplicacionesInformáticas con el uso de Herramientas Multimedia", pagina: "pag10.html" },
+        { titulo: "Tema 4: Realidad aumentada", pagina: "pag11.html" },
+        { titulo: "Tema 5: Ejemplo de video", pagina: "pag9.html" }
+    ];
+
+    let temasHTML = temas.map(t => `
+        <div class="tema-card" onclick="window.open('${t.pagina}', '_blank')">
+            <h3>${t.titulo}</h3>
+        </div>
+    `).join('');
+
+    return `
+        <!DOCTYPE html>
+        <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <header class="main-header"><title>Temas - ${displayUnitName}</title></header>
+            <style>
+                @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+                * {
+                    font-family: 'Press Start 2P', cursive;
+                    box-sizing: border-box;
+                }
+                body {
+                    background: linear-gradient(180deg, #5b0b68, #4b0a5b);
+                    color: #fff;
+                    text-align: center;
+                    padding: 20px;
+                }
+                h1 {
+                    color: #ffd400;
+                    text-shadow: 2px 2px 4px #000;
+                    margin-bottom: 40px;
+                }
+                .tema-card {
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 20px;
+                    border-radius: 12px;
+                    margin: 20px auto;
+                    width: 80%;
+                    max-width: 600px;
+                    cursor: pointer;
+                    transition: transform 0.3s, background-color 0.3s;
+                    border: 2px solid #ff89c9;
+                }
+                .tema-card:hover {
+                    background: rgba(255, 255, 255, 0.2);
+                    transform: scale(1.05);
+                }
+                .tema-card h3 {
+                    margin: 0;
+                    color: #ff89c9;
+                }
+                .back-btn {
+                    background: #ff89c9;
+                    border: none;
+                    padding: 10px 20px;
+                    border-radius: 10px;
+                    color: #241200;
+                    font-weight: bold;
+                    cursor: pointer;
+                    margin-bottom: 20px;
+                    transition: 0.3s;
+                }
+                .back-btn:hover {
+                    background: #ff5fb8;
+                }
+            </style>
+        </head>
+        <body>
+            <button onclick="window.close()" class="back-btn">← Volver</button>
+            <h1>Temas de ${displayUnitName}</h1>
+            ${temasHTML}
+        </body>
+        <footer>
+            © 2025 Proyecto Multimedia · Estilo retro ✨
+        </footer>
+        </html>
+    `;
+}
+        
+        // EVENT LISTENER DE ENTRADA (YA NO INICIA EL AUDIO AUTOMÁTICAMENTE)
+    enterBtn.addEventListener('click', () => {
+    document.body.classList.remove('no-scroll');
+
+    splashScreen.style.display = 'none';
+    mainContent.style.display = 'block';
+
+    showSection(welcomeSection);
+    updateAudioButtonText();
+});
+
+
+        // EVENT LISTENER PARA EL BOTÓN DE CONTROL DE AUDIO (PLAY/PAUSE)
+        btnAudioToggle.addEventListener('click', () => {
+            if (backgroundAudio) {
+                if (backgroundAudio.paused) {
+                    backgroundAudio.play().catch(error => {
+                        console.error('Error al reproducir el audio:', error);
+                        alert('El navegador bloqueó la reproducción. Por favor, asegúrate de haber interactuado con la página primero.');
+                    });
+                } else {
+                    backgroundAudio.pause();
+                }
+                // Actualiza el botón inmediatamente después del intento
+                updateAudioButtonText();
+            }
+        });
+        
+        // EVENT LISTENER PARA SUBIR VOLUMEN
+        btnVolumeUp.addEventListener('click', () => {
+            if (backgroundAudio) {
+                // Aumenta el volumen en 0.1 (10%), asegurando que no pase de 1.0 (100%)
+                backgroundAudio.volume = Math.min(1.0, backgroundAudio.volume + VOLUME_STEP);
+                updateAudioButtonText();
+            }
+        });
+
+        // EVENT LISTENER PARA BAJAR VOLUMEN
+        btnVolumeDown.addEventListener('click', () => {
+            if (backgroundAudio) {
+                // Reduce el volumen en 0.1 (10%), asegurando que no baje de 0.0 (0%)
+                backgroundAudio.volume = Math.max(0.0, backgroundAudio.volume - VOLUME_STEP);
+                updateAudioButtonText();
+            }
+        });
+        
+        // ELIMINADO: EVENT LISTENER PARA MUTE (btnAudioMute.addEventListener('click', toggleMute);)
+
+        // Event listener para el botón de salir
+        btnLogout.addEventListener('click', goToSplashScreen);
+
+        btnWelcome.addEventListener('click', () => showSection(welcomeSection));
+        btnMembers.addEventListener('click', () => showSection(membersSection));
+        btnUnits.addEventListener('click', () => showSection(unitsSection));
+        btnHymn.addEventListener('click', () => showSection(hymnSection));
+        backToMembersBtn.addEventListener('click', () => {
+            currentMember = null;
+            showSection(membersSection);
+        });
+        backToWelcomeBtn.addEventListener('click', () => {
+            showSection(welcomeSection);
+        });
+        addTaskBtn.addEventListener('click', addTask);
+
+        renderMembers();
+        
+        // Inicializa el estado del botón de audio al cargar
+        document.addEventListener('DOMContentLoaded', updateAudioButtonText);
+        window.addEventListener('load', () => {
+    if (window.location.hash === '#tecnologias') {
+        splashScreen.style.display = 'none';
+        mainContent.style.display = 'block';
+        mainContent.classList.add('active');
+
+        showSection(unitsSection);
+
+        // Abre automáticamente Tecnologías Emergentes
+        showUnitTasks2('Unidad 2');
+    }
+});
+document.body.classList.add('no-scroll');
+
+    </script>
+</body>
+</html>
